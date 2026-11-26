@@ -5,6 +5,7 @@ MODEL_VERSION = "v1.0"
 
 app = FastAPI(title="Inference API", version=MODEL_VERSION)
 
+
 @app.get("/health")
 def health() -> dict:
     return {"status": "ok"}
